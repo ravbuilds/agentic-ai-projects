@@ -1,0 +1,19 @@
+[project]
+name = "pdf-to-podcast"
+version = "0.1.0"
+description = "PDF → Podcast using LangChain + Docling + Llama3.1 + ElevenLabs"
+requires-python = ">=3.10"
+
+dependencies = [
+    "langchain",
+    "langchain-community",
+    "python-dotenv",
+    "requests",
+    "docling",
+    "pydub",
+    "streamlit",
+    "openai",
+]
+
+[tool.uv]
+dev-dependencies = ["black", "ruff"]
